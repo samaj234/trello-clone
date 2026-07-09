@@ -1,4 +1,4 @@
-import { Inbox, Calendar, Zap, Puzzle, LayoutTemplate, Plug } from "lucide-react";
+﻿import { Inbox, Calendar, Zap, Puzzle, LayoutTemplate, Plug } from "lucide-react";
 
 const FEATURES = [
   {

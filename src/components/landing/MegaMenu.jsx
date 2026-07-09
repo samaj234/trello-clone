@@ -1,4 +1,4 @@
-export default function MegaMenu({ heading, items, panel, columns = 2 }) {
+﻿export default function MegaMenu({ heading, items, panel, columns = 2 }) {
   return (
     <div className="absolute inset-x-0 top-full z-30 flex border-t border-black/5 bg-white shadow-lg">
       <div className="flex-1 px-10 py-8">

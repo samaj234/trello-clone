@@ -1,4 +1,4 @@
-const TEAMS = [
+﻿const TEAMS = [
   { title: "Marketing teams", desc: "Plan campaigns, launches, and content without losing track of a single deadline." },
   { title: "Product management", desc: "Simplify complex roadmaps and processes with boards built for planning." },
   { title: "Engineering teams", desc: "Ship more code, faster, with a workflow that keeps every sprint visible." },

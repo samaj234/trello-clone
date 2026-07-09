@@ -1,4 +1,4 @@
-export default function PricingHero() {
+﻿export default function PricingHero() {
   return (
     <section className="px-6 pb-6 pt-14 text-center">
       <h1 className="mb-3 text-4xl font-extrabold text-[#172b4d]">Trello your way.</h1>

@@ -1,4 +1,4 @@
-import { useState, useRef } from "react";
+﻿import { useState, useRef } from "react";
 import { Plus, X, MoreHorizontal, Trash2 } from "lucide-react";
 import CardView from "./CardView.jsx";
 
@@ -70,6 +70,7 @@ export default function ListView({
         <div className="relative">
           <button
             onClick={() => setMenuOpen((o) => !o)}
+            aria-label="List options"
             className="rounded p-1 text-[#44546f] hover:bg-[#091e420f]"
           >
             <MoreHorizontal size={16} />
@@ -138,8 +139,9 @@ export default function ListView({
             >
               Add card
             </button>
-            <button
+           <button
               onClick={() => setAdding(false)}
+              aria-label="Cancel adding card"
               className="rounded p-1.5 text-[#44546f] hover:bg-[#091e420f]"
             >
               <X size={18} />

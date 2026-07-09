@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { Plus, X, Star } from "lucide-react";
 import ListView from "./ListView.jsx";
 import CardModal from "./CardModal.jsx";
@@ -121,6 +121,7 @@ export default function BoardView({ board, updateBoard }) {
           <h2 className="text-lg font-bold text-white drop-shadow-sm">{board.title}</h2>
           <button
             onClick={() => updateBoard({ ...board, starred: !board.starred })}
+            aria-label={board.starred ? "Remove from starred boards" : "Add to starred boards"}
             className="rounded p-1 text-white/80 hover:bg-white/20"
           >
             <Star size={18} fill={board.starred ? "currentColor" : "none"} />
@@ -194,6 +195,7 @@ export default function BoardView({ board, updateBoard }) {
                 </button>
                 <button
                   onClick={() => setAddingList(false)}
+                  aria-label="Cancel adding list"
                   className="rounded p-1.5 text-[#44546f] hover:bg-black/10"
                 >
                   <X size={18} />

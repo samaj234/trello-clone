@@ -1,4 +1,4 @@
-import { LayoutGrid } from "lucide-react";
+﻿import { LayoutGrid } from "lucide-react";
 import { Instagram, Facebook, Linkedin, Twitter, Youtube } from "lucide-react";
 
 export function CTABanner({ onSignup }) {
@@ -53,7 +53,7 @@ export default function Footer() {
           ))}
         </div>
         <div className="flex flex-wrap items-center justify-between gap-4 border-t border-black/5 pt-6 text-xs text-[#626f86]">
-          <p>Copyright &copy; {new Date().getFullYear()} — a Trello-style clone project</p>
+          <p>Copyright &copy; {new Date().getFullYear()} â€” a Trello-style clone project</p>
           <div className="flex items-center gap-3">
             <Instagram size={16} />
             <Facebook size={16} />

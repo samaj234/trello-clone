@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { X, Calendar, Trash2, AlignLeft, Tag, Check } from "lucide-react";
 import { LABEL_COLORS } from "../data/seedData.js";
 
@@ -123,6 +123,7 @@ export default function CardModal({ card, listTitle, onClose, onSave, onDelete }
               Save
             </button>
             <button
+            aria-label="Close" 
               onClick={() => {
                 onDelete(card.id);
                 onClose();

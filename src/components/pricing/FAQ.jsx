@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 
 const FAQS = [
@@ -8,11 +8,11 @@ const FAQS = [
   },
   {
     q: "Do you offer any discounted plans?",
-    a: "Yes — Trello offers both a non-profit community discount and an education discount for qualifying organizations.",
+    a: "Yes â€” Trello offers both a non-profit community discount and an education discount for qualifying organizations.",
   },
   {
     q: "What payment methods do you accept?",
-    a: "You can purchase a monthly or annual Standard or Premium subscription with any major credit card. Enterprise customers have additional options — contact sales to learn more.",
+    a: "You can purchase a monthly or annual Standard or Premium subscription with any major credit card. Enterprise customers have additional options â€” contact sales to learn more.",
   },
   {
     q: "How do I cancel my Trello Standard or Premium subscription?",

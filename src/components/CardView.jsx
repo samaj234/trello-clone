@@ -1,4 +1,4 @@
-import { AlignLeft, Calendar } from "lucide-react";
+﻿import { AlignLeft, Calendar } from "lucide-react";
 import { LABEL_COLORS } from "../data/seedData.js";
 
 export default function CardView({ card, onOpen, onDragStart, onDragEnd, dragging }) {

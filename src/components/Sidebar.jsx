@@ -1,4 +1,4 @@
-import { Plus } from "lucide-react";
+﻿import { Plus } from "lucide-react";
 import { BOARD_BACKGROUNDS } from "../data/seedData.js";
 
 export default function Sidebar({ boards, activeId, onSelect, onCreate, collapsed }) {

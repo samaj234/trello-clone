@@ -1,4 +1,4 @@
-import { LayoutGrid, ChevronDown, Search, Bell, HelpCircle, User } from "lucide-react";
+﻿import { LayoutGrid, ChevronDown, Search, Bell, HelpCircle, User } from "lucide-react";
 
 export default function TopNav({ onCreateBoard }) {
   return (
@@ -8,7 +8,8 @@ export default function TopNav({ onCreateBoard }) {
           <LayoutGrid size={22} strokeWidth={2.4} />
           <span className="text-lg font-bold">Trello</span>
         </div>
-        <button className="flex items-center gap-1 rounded px-2 py-1 text-sm font-medium text-[#44546f] hover:bg-[#091e420f]">
+        <button
+        className="flex items-center gap-1 rounded px-2 py-1 text-sm font-medium text-[#44546f] hover:bg-[#091e420f]">
           Workspaces <ChevronDown size={14} />
         </button>
         <button

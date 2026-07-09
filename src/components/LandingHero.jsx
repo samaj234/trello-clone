@@ -1,4 +1,4 @@
-import { Play } from "lucide-react";
+﻿import { Play } from "lucide-react";
 
 export default function Hero({ onSignup }) {
   return (
@@ -35,7 +35,8 @@ export default function Hero({ onSignup }) {
                 Sign up
               </button>
             </form>
-            <button className="flex items-center gap-2 rounded-md px-3 py-2.5 text-sm font-semibold text-[#0c66e4] hover:bg-[#e9f2ff]">
+            <button
+            className="flex items-center gap-2 rounded-md px-3 py-2.5 text-sm font-semibold text-[#0c66e4] hover:bg-[#e9f2ff]">
               <Play size={16} /> Watch video
             </button>
           </div>

@@ -1,4 +1,4 @@
-const STATS = [
+﻿const STATS = [
   { pct: "75%", desc: "of organizations report seeing value from Trello within 30 days." },
   { pct: "81%", desc: "of customers chose Trello for how easy it is to use." },
   { pct: "74%", desc: "of customers say Trello improved communication across their team." },
